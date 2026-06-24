@@ -1,0 +1,10 @@
+﻿{
+  "discordHost": "canary.discord.com",
+  "password": "ŞİFRE",
+  "discordToken": "HESAP TOKENİNİZ",
+  "guildId": "URLYİ ÇEKECEĞİNİZ GUİLD İD",
+  "gatewayUrl": "wss://gateway-us-east1-b.discord.gg",
+  "os": "linux",
+  "browser": "firefox",
+  "device": "alp"
+}
